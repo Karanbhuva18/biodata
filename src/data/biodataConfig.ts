@@ -493,15 +493,6 @@ export const biodataConfig = {
     email: 'karanbhuva9861@gmail.com',
   },
 
-  backgroundMusic: {
-    enabled: true,
-    title: 'Tenu Leke Main Jaawanga',
-    youtubeVideoId: 'Cu3QpWEfqgg',
-    /** Optional local MP3 (e.g. '/audio/tenu-leke.mp3') — overrides YouTube when set */
-    localAudioSrc: '',
-    volume: 45,
-  },
-
   footer: {
     location: 'Rajkot, Gujarat',
     message: 'Made with care and a hope for a beautiful journey ahead.',

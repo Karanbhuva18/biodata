@@ -1,5 +1,4 @@
 import { Download } from 'lucide-react';
-import { BackgroundMusic } from './BackgroundMusic';
 
 export function SavePdfButton() {
   const handlePrint = () => {
@@ -7,7 +6,7 @@ export function SavePdfButton() {
   };
 
   return (
-    <div className="no-print pointer-events-none fixed inset-x-0 bottom-4 z-50 flex items-center justify-center gap-2.5 px-3 sm:bottom-6">
+    <div className="no-print pointer-events-none fixed inset-x-0 bottom-4 z-50 flex items-center justify-center px-3 sm:bottom-6">
       <button
         type="button"
         onClick={handlePrint}
@@ -17,8 +16,6 @@ export function SavePdfButton() {
         <Download className="h-4 w-4 text-[#C5A46D]" />
         <span>Save PDF</span>
       </button>
-
-      <BackgroundMusic />
     </div>
   );
 }
