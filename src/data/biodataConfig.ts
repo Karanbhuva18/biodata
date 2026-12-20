@@ -204,7 +204,7 @@ export const biodataConfig = {
     highlights: ['Continuous Learning', 'Work–Life Balance', 'Family Values'],
     statsGrid: [
       { label: 'AGE', value: 'LIVE_AGE' },
-      { label: 'HEIGHT', value: '[ADD LATER]' },
+      { label: 'HEIGHT', value: "5'7\"" },
       { label: 'EDUCATION', value: 'MSc IT (Completed)' },
       { label: 'PROFESSION', value: 'Software Developer' },
       { label: 'WORK LOCATION', value: 'Rajkot, Gujarat' },
@@ -220,7 +220,7 @@ export const biodataConfig = {
       { label: 'Name', value: 'Karan Bhuva', icon: 'user' },
       { label: 'Date of Birth', value: '13 / 02 / 2003', icon: 'calendar' },
       { label: 'Age', value: 'LIVE_AGE', icon: 'hourglass' },
-      { label: 'Height', value: '[ADD LATER]', icon: 'ruler' },
+      { label: 'Height', value: "5'7\"", icon: 'ruler' },
       { label: 'Weight', value: '52 kg', icon: 'scale' },
       { label: 'Blood Group', value: 'B+', icon: 'droplet' },
       { label: 'Mother Tongue', value: 'Gujarati', icon: 'languages' },
