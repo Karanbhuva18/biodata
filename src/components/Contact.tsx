@@ -170,6 +170,43 @@ export function Contact() {
             );
           })}
         </div>
+
+        {/* Parents Direct Contact Bar */}
+        <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:gap-6">
+          <a
+            href={`tel:${sanitizePhone(contact.fatherContactNumber)}`}
+            className="flex items-center justify-between rounded-2xl border border-[#C5A46D]/35 bg-[#702C3B]/45 px-5 py-4 transition-all duration-300 hover:border-[#C5A46D]/75 hover:bg-[#702C3B]/70"
+          >
+            <div>
+              <p className="text-[11px] font-medium tracking-wider text-[#C5A46D] uppercase">
+                Father (Rohitbhai Bhuva)
+              </p>
+              <p className="mt-0.5 text-sm font-semibold text-[#FFF8EE] sm:text-base">
+                {contact.fatherContactNumber}
+              </p>
+            </div>
+            <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-[#FFF8EE] text-[#54202E]">
+              <Phone className="h-4 w-4" />
+            </span>
+          </a>
+
+          <a
+            href={`tel:${sanitizePhone(contact.motherContactNumber)}`}
+            className="flex items-center justify-between rounded-2xl border border-[#C5A46D]/35 bg-[#702C3B]/45 px-5 py-4 transition-all duration-300 hover:border-[#C5A46D]/75 hover:bg-[#702C3B]/70"
+          >
+            <div>
+              <p className="text-[11px] font-medium tracking-wider text-[#C5A46D] uppercase">
+                Mother (Reenaben Bhuva)
+              </p>
+              <p className="mt-0.5 text-sm font-semibold text-[#FFF8EE] sm:text-base">
+                {contact.motherContactNumber}
+              </p>
+            </div>
+            <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-[#FFF8EE] text-[#54202E]">
+              <Phone className="h-4 w-4" />
+            </span>
+          </a>
+        </div>
       </div>
     </section>
   );

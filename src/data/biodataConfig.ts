@@ -325,6 +325,7 @@ export const biodataConfig = {
           { label: 'Name', value: 'Rohitbhai Bhuva' },
           { label: 'Occupation', value: 'Private Employee — Manager' },
           { label: 'Company', value: 'Galaxy Chain Pvt. Ltd.' },
+          { label: 'Contact Number', value: '+91 97377 09861' },
         ],
       },
       {
@@ -333,6 +334,7 @@ export const biodataConfig = {
         details: [
           { label: 'Name', value: 'Reenaben Bhuva' },
           { label: 'Occupation', value: 'Homemaker (Housewife)' },
+          { label: 'Contact Number', value: '+91 82009 83040' },
         ],
       },
       {
@@ -384,7 +386,7 @@ export const biodataConfig = {
     heading: 'Family Background & Assets',
     subtitle: 'Modest foundations built with steady hard work across generations.',
     summaryLine:
-      'Total Family Property: 3 Homes (2 Houses + 1 3BHK Apartment) & 25 Vigha Agricultural Land',
+      'Total Family Property: 3 Homes (2 Houses + 3BHK Apartment) & 25 Vigha Agricultural Land',
     items: [
       {
         id: 'land',
@@ -490,6 +492,8 @@ export const biodataConfig = {
       'For further communication, please feel free to connect directly with me or my family.',
     familyContactNumber: '+91 70410 09861',
     whatsappNumber: '+91 70410 09861',
+    fatherContactNumber: '+91 97377 09861',
+    motherContactNumber: '+91 82009 83040',
     email: 'karanbhuva9861@gmail.com',
   },
 
